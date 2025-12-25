@@ -1,0 +1,667 @@
+--------CN-21-09-2025----------
+Bạn nói: call Daman City
+Dịch ra: gọi tên thành phố Daman
+
+Bạn nói: Việt Nam
+Dịch ra: Vietnam.
+
+Bạn nói: Hồ Chí Minh city
+Dịch ra: The Gulf of Mexico City.
+
+Bạn nói: Tên bạn là gì
+Dịch ra: What's your name?
+
+Bạn nói: 私はベトナムから来ました
+Dịch ra: Tôi đến từ vietnam.
+
+Bạn nói: 私はあんこです
+Dịch ra: Tôi là người này.
+
+Bạn nói: 私は 倫太郎です
+Dịch ra: Tôi là lentaro.
+
+Bạn nói: 私はあんこです
+Dịch ra: Tôi là Anko
+
+Bạn nói: 私は キリンです
+Dịch ra: Tôi là Kirin
+
+Bạn nói: we live in Baltimore City
+Dịch ra: Chúng tôi sống tại Thành phố Baltimore.
+
+Bạn nói: Philippines Đà Nẵng
+Dịch ra: Philippines Da Nang
+
+Bạn nói: Xin chào tôi là người Việt Nam
+Dịch ra: Hello, I am Vietnamese.
+
+Bạn nói: Xin chào mọi người
+Dịch ra: Hello everyone.
+
+Bạn nói: Xin chào mọi người
+Dịch ra: Hello everyone
+
+Bạn nói: Xin chào mọi người
+Dịch ra: Hello everyone
+
+Bạn nói: Xin chào tất cả mọi người
+Dịch ra: Hello everyone
+
+--------T6-17-10-2025----------
+Bạn nói: Xin chào
+Dịch ra: Hi.
+
+Bạn nói: chào em
+Dịch ra: Hi, there.
+
+Bạn nói: tôi sống ở Hồ Chí Minh
+Dịch ra: I live in Munich.
+
+Bạn nói: Mở thành phố Hồ Chí Minh
+Dịch ra: Open Ho Chi Minh City
+
+Bạn nói: tôi đã đi du lịch ở Nha Trang Khánh Hòa
+Dịch ra: I visited Nha Trang, Khánh Hòa.
+
+Bạn nói: chào em
+Dịch ra: Hello.
+
+Bạn nói: 我来自中国
+Dịch ra: Tôi đến từ Trung Quốc.
+
+Bạn nói: I come from England
+Dịch ra: Tôi đến từ nước Anh.
+ 
+Bạn nói: Je viens de France
+Dịch ra: Tôi đến từ nước Pháp.
+ 
+Bạn nói: Ich komme aus Deutschland
+Dịch ra: Tôi đến từ nước Đức.
+ 
+Bạn nói: Saya berasal dari Indonesia
+Dịch ra: Tôi đến từ Indonesia.
+
+Bạn nói: 私は日本から来ました
+Dịch ra: Tôi đến từ Nhật Bản.
+
+Bạn nói: 저는 한국에서 왔어요
+Dịch ra: Tôi đến từ Hàn Quốc.
+
+Bạn nói: Я из России
+Dịch ra: Tôi đến từ nước Nga.
+ 
+Bạn nói: ฉันมาจากประเทศไทย
+Dịch ra: Tôi đến từ Thái Lan.
+ 
+ls -l /dev/input/event*
+--------T2-20-10-2025----------
+Bạn nói: Xin chào mọi người
+Dịch ra: Greetings everyone.
+
+Bạn nói: chào mọi người tôi tên là Hoàng
+Dịch ra: Hello everyone, my name is Hoàng.
+
+Bạn nói: Xin chào tôi là người Pháp
+Dịch ra: Bonjour, je suis Français.
+
+Bạn nói: Xin chào tôi là người Pháp
+Dịch ra: Hello, I am French.
+
+Bạn nói: Tôi đến từ Tokyo Nhật Bản
+Dịch ra: I am from Tokyo Nhật Bản
+
+Bạn nói: Tôi đến từ Osaka
+Dịch ra: I am from Osaka.
+
+Bạn nói: Tôi đến từ Pháp
+Dịch ra: I am from France
+
+Bạn nói: Tôi đến từ Thái Lan
+Dịch ra: I am from Thailand
+
+Bạn nói: Tôi muốn đi du lịch ở Nhật Bản
+Dịch ra: I want to travel in Japan.
+
+Bạn nói: là du khách ở Nhật Bản
+Dịch ra: 日本での旅行者
+
+Bạn nói: tôi đang sống ở Osaka
+Dịch ra: 私はOsakaに住んでいます。
+
+Bạn nói: tôi là du khách đến từ Mỹ
+Dịch ra: I am a tourist from the United States.
+
+Bạn nói: どこに住んでいますか
+Dịch ra: Quý khách đang sinh sống ở đâu ạ?
+
+--------CN-26-10-2025----------
+Bạn nói: Xin chào mọi người
+Dịch ra: Hello everyone
+
+Bạn nói: Xin chào tất cả quý vị ông bà
+Dịch ra: Hello, ladies and gentlemen.
+
+Bạn nói: Toshiba ở Nha Trang
+Dịch ra: Toshiba in Nha Trang
+
+--------CN-02-11-2025----------
+Bạn nói: Xin chào tôi là người Thái
+Dịch ra: สวัสดี ฉันเป็นคนไทย
+
+Bạn nói: Xin chào Tôi là người Hàn Quốc
+Dịch ra: 안녕하세요. 저는 한국 사람입니다.
+
+Bạn nói: Thái Lan là một đất nước xinh đẹp
+Dịch ra: ประเทศไทยเป็นประเทศที่สวยงาม
+
+Bạn nói: đây là quốc gia Thái Lan
+Dịch ra: นี่คือประเทศไทย
+
+Bạn nói: đây là nước Nga
+Dịch ra: Это Россия
+
+Bạn nói: đây là nước Thái Lan
+Dịch ra: นี่คือประเทศ Thái Lan
+
+Bạn nói: đây là nước Pháp
+Dịch ra: C'est la France
+
+Bạn nói: Đây là Thái Lan
+Dịch ra: นี่คือประเทศไทย
+
+Bạn nói: Thái Lan là một đất nước xinh đẹp
+Dịch ra: ประเทศไทยเป็นประเทศที่สวยงาม
+
+Bạn nói: tôi yêu đất nước Thái Lan
+Dịch ra: ฉันรักประเทศไทย
+
+Bạn nói: Thái Lan là một đất nước xinh đẹp
+Dịch ra: ประเทศไทยเป็นประเทศที่สวยงาม
+
+Bạn nói: Thái Lan là một quốc gia xinh đẹp
+Dịch ra: ประเทศไทยเป็นประเทศที่สวยงาม
+
+Bạn nói: Thái Lan là một quốc gia xinh đẹp
+Dịch ra: ประเทศไทยเป็นประเทศที่สวยงาม
+
+Bạn nói: Đây là Thái Lan
+Dịch ra: นี่คือประเทศไทย
+
+Bạn nói: Xin Chào Việt Nam đây là Nha Trang Khánh Hòa
+Dịch ra: Hello Việt Nam, this is Nha Trang Khánh Hòa.
+
+Bạn nói: Xin Chào Việt Nam đây là Nha Trang Khánh Hòa
+Dịch ra: Hello Vietnam, this is Nha Trang, Khanh Hoa.
+
+Bạn nói: hello I'm leaving for children City
+Dịch ra: Xin chào, tôi đang đi đến children City.
+
+Bạn nói: Hello Việt Nam
+Dịch ra: Hello Việt Nam
+
+Bạn nói: Xin chào Hãy kiểm tra và chạy sản phẩm thử
+Dịch ra: Hello. Please check and run the product trial.
+
+Bạn nói: Việt Nam
+Dịch ra: Việt Nam
+
+Bạn nói: hello what's your name
+Dịch ra: Xin chào, bạn tên là gì?
+
+Bạn nói: Xin chào
+Dịch ra: Hello
+
+Bạn nói: Xin chào bạn tên là gì
+Dịch ra: Hello, what is your name?
+
+Bạn nói: Xin chào tôi là người Việt Nam
+Dịch ra: Hello, I am Vietnamese.
+
+Bạn nói: Xin chào
+Dịch ra: Hello
+
+Bạn nói: Xin chào tôi là người Việt Nam
+Dịch ra: Hello, I am Vietnamese.
+
+Bạn nói: Xin chào Tôi là người Mỹ
+Dịch ra: Hello, I am American.
+
+--------T7-08-11-2025----------
+Bạn nói: Việt Nam là một đất nước xinh đẹp với nền văn hóa phong phú
+Dịch ra: Vietnam is a beautiful country with a rich culture.
+
+Bạn nói: Việt Nam là một đất nước xinh đẹp với nền văn hóa phong phú
+Dịch ra: ベトナムは、豊かな文化を持つ美しい国です。
+
+--------T2-10-11-2025----------
+Bạn nói: what a beautiful day
+Dịch ra: Thật là một ngày đẹp trời.
+
+Bạn nói: what a beautiful day what a beautiful day
+Dịch ra: Thật là một ngày đẹp trời! Thật là một ngày đẹp trời!
+
+Bạn nói: 今日は良い天気です
+Dịch ra: Hôm nay thời tiết đẹp.
+
+Bạn nói: thời tiết hôm nay đẹp
+Dịch ra: 本日は良い天気です。
+
+Bạn nói: Xin chào
+Dịch ra: Hello
+
+Bạn nói: 私は暑い夏の日にアイスクリームを食べるのが本当に好きです
+Dịch ra: Tôi thực sự thích ăn kem vào một ngày hè nóng bức.
+
+Bạn nói: Tôi thực sự thích ăn kem vào những ngày hè nóng nực
+Dịch ra: 私は暑い夏の日にはアイスクリームを食べるのが本当に好きです。
+
+Bạn nói: Tôi thực sự thích ăn kem vào những ngày hè nóng nực
+Dịch ra: 私は暑い夏の日には、アイスクリームが大好きです。
+
+Bạn nói: 私は暑い夏の日にアイスクリームを食べるのが本当に好きです です
+Dịch ra: Tôi thực sự thích ăn kem vào một ngày hè nóng nực.
+
+Bạn nói: Võ Tắc Thiên
+Dịch ra: 武則天
+
+Bạn nói: 私は暑い夏の日にアイスクリームを食べるのが本当に好きです
+Dịch ra: Tôi rất thích ăn kem vào ngày hè nóng bức.
+
+Bạn nói: Xin chào tôi là bạn của
+Dịch ra: こんにちは、私は…の友人です。
+
+--------T4-26-11-2025----------
+Bạn nói: Tôi muốn đặt một phòng đôi vào ngày 24 tháng 10
+Dịch ra: I would like to book a double room on October 24th.
+
+Bạn nói: bạn có thể xếp cho chúng tôi thêm một giường nữa được không
+Dịch ra: Could you please arrange an extra bed for us?
+
+Bạn nói: Tôi thật sự rất tiếc điều này trái với quy định của nhà hàng khách sạn của chúng tôi
+Dịch ra: We sincerely apologize, but this is contrary to our hotel and restaurant's policy.
+
+Bạn nói: Xin chào quý khách tôi là Thanh Lam người sẽ phục vụ của quý khách Tối nay
+Dịch ra: Good evening, esteemed guest. I am Thanh Lam, and I will be your server tonight.
+
+Bạn nói: tôi rất tiếc nhưng hiện không có thông tin về việc đặt bàn của quý khách quý khách có thể vui lòng cho tôi biết ông bà đặt bàn lúc nào được không ạ
+Dịch ra: I am very sorry, but we currently have no record of your table reservation. Could you please advise us of the time you made the booking?
+
+Bạn nói: tôi vô cùng Xin lỗi tôi sẽ thông báo với bếp và đổi đĩa khác cho quý khách
+Dịch ra: I sincerely apologize. I will inform the kitchen and prepare a different dish for you.
+
+Bạn nói: hóa đơn của quý khách đi ạ Quý khách muốn thanh toán bằng thẻ hay tiền mặt ạ
+Dịch ra: Here is your bill. Would you like to pay by card or cash?
+
+Bạn nói: hóa đơn của quý khách đây ạ Quý khách muốn thanh toán bằng thẻ hay tiền mặt ạ
+Dịch ra: Here is your bill. Would you like to pay by card or cash?
+
+Bạn nói: Quý khách có hài lòng với dịch vụ của chúng tôi không ạ
+Dịch ra: Are you satisfied with our service?
+
+Bạn nói: Quý khách có hài lòng với dịch vụ của chúng tôi không ạ
+Dịch ra: 弊社のサービスにご満足いただけましたでしょうか。
+
+Bạn nói: Xin chào Chúng tôi có thể giúp gì được cho quý khách
+Dịch ra: いらっしゃいませ。何かお手伝いできることはございますか。
+
+Bạn nói: Tôi muốn đặt một phần hướng ra biển vào ngày 24 tháng 12
+Dịch ra: I would like to reserve a sea-view section for December 24th.
+
+Bạn nói: bạn có thể sắp xếp cho chúng tôi gặp quản lý của bạn có được không
+Dịch ra: Could you please arrange a meeting with your manager for us?
+
+Bạn nói: Xin chào
+Dịch ra: Hello
+
+Bạn nói: Chúng tôi là du khách nước ngoài đến Việt Nam để du lịch
+Dịch ra: We are international visitors traveling to Vietnam for tourism.
+
+--------T3-09-12-2025----------
+Bạn nói: Thái Lan là một quốc gia có nền du lịch phát triển
+Dịch ra: Thailand is a country with a developed tourism industry.
+
+Bạn nói: Tôi có thể giúp gì được cho quý khách đã
+Dịch ra: How may I assist you?
+
+Bạn nói: can I help you
+Dịch ra: Tôi có thể giúp gì cho quý khách ạ?
+
+Bạn nói: can I help you
+Dịch ra: Tôi có thể giúp gì cho quý khách?
+
+Bạn nói: can I help you
+Dịch ra: Tôi có thể giúp gì cho quý khách không?
+
+Bạn nói: can I help you
+Dịch ra: Tôi có thể giúp gì cho quý khách?
+
+Bạn nói: Bạn sống ở đâu
+Dịch ra: どちらにお住まいですか？
+
+Bạn nói: Bạn đang sống ở đâu
+Dịch ra: どちらにお住まいですか。
+
+Bạn nói: bạn cần gì ạ
+Dịch ra: 무엇을 도와드릴까요?
+
+Bạn nói: bạn cần chúng tôi phục vụ gì ạ
+Dịch ra: 무엇을 도와드릴까요?
+
+Bạn nói: bạn cần chúng tôi phục vụ gì ạ
+Dịch ra: 무엇을 도와드릴까요?
+
+Bạn nói: Tôi có thể giúp gì được cho bạn
+Dịch ra: 무엇을 도와드릴까요?
+
+Bạn nói: Xin chào Tôi là nhân viên của khách sạn này
+Dịch ra: 안녕하세요, 저는 이 호텔 직원입니다.
+
+Bạn nói: Xin chào Tôi là nhân viên khách sạn này
+Dịch ra: 안녕하세요, 저는 이 호텔 직원입니다.
+
+Bạn nói: Xin chào Tôi là nhân viên của khách sạn
+Dịch ra: 안녕하세요, 저는 호텔 직원입니다.
+
+Bạn nói: Xin chào Tôi là nhân viên của khách sạn
+Dịch ra: 안녕하세요, 저는 호텔 직원입니다.
+
+Bạn nói: Xin chào Rất hân hạnh được phục vụ quý khách
+Dịch ra: 안녕하세요. 고객님을 모시게 되어 대단히 기쁩니다.
+
+Bạn nói: can I help you
+Dịch ra: Tôi có thể giúp gì cho quý khách?
+
+Bạn nói: can I help you sure
+Dịch ra: Tôi có thể giúp gì cho quý khách không? Vâng.
+
+Bạn nói: quý khách đã từng đặt dịch vụ của chúng tôi trước đây chưa nhỉ
+Dịch ra: お客様は以前に弊社のサービスをご予約されたことはございますでしょうか。
+
+--------T4-10-12-2025----------
+Bạn nói: Xin chào quý khách
+Dịch ra: お客様、こんにちは。
+
+Bạn nói: Xin chào quý khách
+Dịch ra: สวัสดิ ้ นครับ
+
+Bạn nói: Chúng tôi có thể giúp gì được cho quý khách
+Dịch ra: อะไรที ่ เป ็ นไปได ้ ให ้ แก ่
+
+Bạn nói: Xin chào
+Dịch ra: いらっしゃいませ
+
+Bạn nói: Xin chào quý khách
+Dịch ra: こんにちは。
+
+Bạn nói: 全然違う
+Dịch ra: không thể khác.
+
+Bạn nói: Xin chào quý khách
+Dịch ra: こんにちは。
+
+Bạn nói: nhân viên của chúng tôi rất quan trọng được phục vụ cho quý khách
+Dịch ra: スタッフはお客様を満足しています。
+
+Bạn nói: Xin chào quý khách
+Dịch ra: こんにちは。
+
+Bạn nói: Xin chào quý khách
+Dịch ra: こんにちは。
+
+Bạn nói: Xin chào quý khách
+Dịch ra: こんにちは。
+
+Bạn nói: こんにちは
+Dịch ra: Xin chào.
+
+Bạn nói: Xin chào quý khách
+Dịch ra: こんにちは。
+
+Bạn nói: こんにちは
+Dịch ra: Xin chào.
+
+Bạn nói: Xin chào quý khách
+Dịch ra: こんにちは。
+
+Bạn nói: こんにちは
+Dịch ra: Xin chào.
+
+Bạn nói: Xin chào quý khách
+Dịch ra: こんにちは。
+
+Bạn nói: こんにちは
+Dịch ra: Xin chào.
+
+Bạn nói: いらっしゃいませこんにちは
+Dịch ra: Xin chào.
+
+Bạn nói: 今どこに住んでいますか
+Dịch ra: Và nơi chúng ta đang sống
+
+Bạn nói: 今お客さんはどこに住んでいますか
+Dịch ra: Và giờ, những khách ở đây
+
+Bạn nói: can I help you sure
+Dịch ra: Tôi có thể giúp bạn chắc chắn
+
+Bạn nói: Tôi có thể giúp gì được cho bạn
+Dịch ra: What can I do for you?
+
+Bạn nói: Tôi có thể giúp gì được cho bạn
+Dịch ra: What can I do for you?
+
+Bạn nói: can I help you
+Dịch ra: Tôi có thể giúp được không?
+
+Bạn nói: Dân Trí
+Dịch ra: デュバリアン
+
+Bạn nói: Xin chào quý khách
+Dịch ra: こんにちは。
+
+Bạn nói: công chúa
+Dịch ra: 神様。
+
+Bạn nói: いらっしゃいませ
+Dịch ra: Xin chào.
+
+Bạn nói: Xin chào
+Dịch ra: こんにちは。
+
+Bạn nói: こんにちは
+Dịch ra: Xin chào.
+
+Bạn nói: こんにちは
+Dịch ra: Xin chào.
+
+Bạn nói: Xin chào
+Dịch ra: こんにちは。
+
+Bạn nói: こんにちは
+Dịch ra: Xin chào.
+
+Bạn nói: Xin chào
+Dịch ra: こんにちは。
+
+Bạn nói: こんにちは
+Dịch ra: Xin chào.
+
+Bạn nói: Xin chào
+Dịch ra: こんにちは。
+
+Bạn nói: こんにちは
+Dịch ra: Xin chào.
+
+Bạn nói: Xin chào
+Dịch ra: こんにちは
+
+Bạn nói: こんにちは
+Dịch ra: Xin chào.
+
+--------T5-11-12-2025----------
+Bạn nói: Tôi có thể giúp gì được cho quý khách
+Dịch ra: How may I assist you?
+
+Bạn nói: help you put a table
+Dịch ra: Giúp quý khách đặt bàn
+
+Bạn nói: can I have your name
+Dịch ra: Quý khách vui lòng cho biết tên ạ?
+
+Bạn nói: Amazon và tables
+Dịch ra: Amazon and tables
+
+Bạn nói: I'm afraid that table is reserved
+Dịch ra: Rất tiếc, bàn đó đã được đặt trước.
+
+Bạn nói: Assassin YouTube
+Dịch ra: Assassin YouTube
+
+Bạn nói: I'll show you to the table this way please
+Dịch ra: Mời quý khách theo lối này ạ, tôi sẽ dẫn quý khách đến bàn.
+
+Bạn nói: Quý khách có muốn gọi đồ uống gì không
+Dịch ra: Would you like to order any drinks?
+
+Bạn nói: Ô Ăn xoài người xem
+Dịch ra: [CLARIFY: Please provide context for "Ô Ăn xoài người xem".]
+
+Bạn nói: well I'm sorry we're all out of the salmon
+Dịch ra: Chúng tôi rất tiếc, món cá hồi đã hết.
+
+Bạn nói: I'm afraid we don't have this kind of service
+Dịch ra: 申し訳ございませんが、こちらのサービスはご用意しておりません。
+
+Bạn nói: いらっしゃいませ 何の様でいらっしゃいますか
+Dịch ra: Welcome. How may I assist you?
+
+Bạn nói: 今日は御殿場市まで ご挨拶でよろしいでしょうか
+Dịch ra: Would it be alright to make a courtesy call in Gotemba City today?
+
+Bạn nói: chúa là của tôi
+Dịch ra: 神は私のものです
+
+Bạn nói: 何になさいますか
+Dịch ra: Quý khách dùng gì ạ?
+
+Bạn nói: quý khách đã quyết định việc gọi nhóm chưa
+Dịch ra: グループでのご注文はもうお決まりになりましたか？
+
+Bạn nói: お待たせしました
+Dịch ra: Cảm ơn quý khách đã chờ đợi.
+
+Bạn nói: đã từng thưởng thức món ăn Việt chưa
+Dịch ra: ベトナム料理を召し上がったことがありますか
+
+Bạn nói: ảnh hoa xẻo bổ sung sữa
+Dịch ra: [CLARIFY: 'ảnh hoa xẻo'가 무엇을 의미하는지 명확히 해주세요.]
+
+Bạn nói: ảnh hoa sen
+Dịch ra: 연꽃 사진
+
+Bạn nói: ảnh hoa sen
+Dịch ra: 연꽃 사진
+
+Bạn nói: Quý khách muốn bắt đầu bằng Láng Hạ
+Dịch ra: So you want to start with the Lower Passage.
+
+Bạn nói: Quý khách muốn bắt đầu bằng l
+Dịch ra: So you want to start with l.
+
+Bạn nói: Quý khách muốn bắt đầu bằng ngón nào
+Dịch ra: So what do you want to start with?
+
+Bạn nói: xin lỗi vì bất quý khách đợi lâu
+Dịch ra: Sorry about the long wait.
+
+--------T5-18-12-2025----------
+Bạn nói: Xin chào Bạn khỏe không
+Dịch ra: こんにちは、お元気ですか？
+
+Bạn nói: Xin chào Bạn cần gì ạ
+Dịch ra: いらっしゃいませ。何かお手伝いできることはございますか？
+
+Bạn nói: Xin chào quý khách quý khách cần gì ạ
+Dịch ra: いらっしゃいませ。何かお手伝いできることはございますでしょうか。
+
+Bạn nói: Xin chào quý khách
+Dịch ra: いらっしゃいませ
+
+Bạn nói: Xin chào quý khách
+Dịch ra: お客様、こんにちは
+
+Bạn nói: Xin chào quý khách
+Dịch ra: お客様、こんにちは。
+
+Bạn nói: Xin chào quý khách
+Dịch ra: お客様、こんにちは
+
+Bạn nói: Xin chào quý khách
+Dịch ra: いらっしゃいませ
+
+Bạn nói: Xin chào quý khách quý khách
+Dịch ra: Hello, dear guest.
+
+Bạn nói: Xin chào
+Dịch ra: Hello
+
+Bạn nói: Xin chào Quý khách cần gì ạ
+Dịch ra: いらっしゃいませ。何かお手伝いできることはございますか。
+
+Bạn nói: Xin chào
+Dịch ra: こんにちは
+
+Bạn nói: Xin chào quý khách quý khách Cần dạ
+Dịch ra: いらっしゃいませ。何かございましたでしょうか？
+
+Bạn nói: Xin chào quý khách quý khách cần gì à
+Dịch ra: いらっしゃいませ。何かお手伝いできることはございますか？
+
+Bạn nói: Xin chào
+Dịch ra: いらっしゃいませ
+
+Bạn nói: Xin chào
+Dịch ra: こんにちは
+
+Bạn nói: やなぎ
+Dịch ra: [CLARIFY: Đây là tên riêng hay từ chỉ cây liễu?]
+
+Bạn nói: Xin chào
+Dịch ra: こんにちは
+
+Bạn nói: Xin chào
+Dịch ra: こんにちは
+
+Bạn nói: ベントレー
+Dịch ra: Bentley
+
+Bạn nói: Bạn tên là gì
+Dịch ra: お名前は何ですか？
+
+Bạn nói: Xin chào bạn tên là gì
+Dịch ra: Hello, what's your name?
+
+Bạn nói: Xin chào bạn tên là gì
+Dịch ra: Hello, what's your name?
+
+Bạn nói: hello how can I help you
+Dịch ra: Xin chào. Làm thế nào tôi có thể giúp bạn?
+
+Bạn nói: Xin chào
+Dịch ra: Hello.
+
+Bạn nói: Xin chào Tôi có thể giúp gì cho bạn
+Dịch ra: Hello. What can I do for you?
+
+Bạn nói: hello how can I help you
+Dịch ra: Xin chào. Làm thế nào tôi có thể giúp bạn?
+
+Bạn nói: Xin chào
+Dịch ra: Hello.
+
+Bạn nói: Xin chào
+Dịch ra: こんにちは
+
+Bạn nói: こんにちは
+Dịch ra: Xin chào
+

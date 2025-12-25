@@ -1,0 +1,130 @@
+cd lv_port_linux
+rm -rf build
+cmake -B build .
+cmake --build build
+cd lv_port_linux
+sudo service lightdm stop
+EVDEV_DEV_NAME=/dev/input/touchscreen0 ./build/bin/rasp_ui
+--------------./build/bin/rasp_ui--------------
+sudo service lightdm start
+-----------------------------------
+sudo apt-get install p7zip
+wget https://files.waveshare.com/upload/4/4a/UPS_HAT_B.7z
+7zr x UPS_HAT_B.7z -r -o./
+cd UPS_HAT_B
+python3 INA219.py
+cd Model 
+source env/bin/activate
+export GEMINI_API_KEY="AIzaSyBV1e4Tuwj5ydSigHF3blwQSnHXbbW7f0s"
+python backend_server.py
+
+//////////////////////////////////////////////////////////
+sudo bash -c 'cat > /etc/systemd/system/rasp-backend.service << "EOF"
+[Unit]
+Description=Rasp Backend Server
+After=network.target
+
+[Service]
+Type=simple
+User=pi
+WorkingDirectory=/home/pi/Desktop/headphone/Model
+Environment="GEMINI_API_KEY=AIzaSyBV1e4Tuwj5ydSigHF3blwQSnHXbbW7f0s"
+ExecStart=/bin/bash -c "source env/bin/activate && python backend_server.py"
+Restart=on-failure
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target
+EOF'
+
+//////////////////////////////////////////////////////////
+sudo bash -c 'cat > /etc/systemd/system/rasp-ui.service << "EOF"
+[Unit]
+Description=Rasp UI Application
+After=rasp-backend.service
+Wants=rasp-backend.service
+
+[Service]
+Type=simple
+User=pi
+WorkingDirectory=/home/pi/Desktop/headphone/lv_port_linux
+Environment="DISPLAY=:0"
+Environment="EVDEV_DEV_NAME=/dev/input/touchscreen0"
+ExecStartPre=/usr/bin/sudo /usr/sbin/service lightdm stop
+ExecStart=/bin/bash -c "sudo EVDEV_DEV_NAME=/dev/input/touchscreen0 ./build/bin/rasp_ui"
+Restart=on-failure
+RestartSec=10
+
+[Install]
+WantedBy=graphical.target
+EOF'
+
+//////////////////////////////////////////////////////////
+Kiểm tra status:
+sudo systemctl status rasp-backend.service
+sudo systemctl status rasp-ui.service
+
+//////////////////////////////////////////////////////////
+Dừng service:
+sudo systemctl status rasp-backend.service
+sudo systemctl status rasp-ui.service
+
+//////////////////////////////////////////////////////////
+Event device có thể thay đổi sau mỗi reboot. Nếu cảm ứng không xuất hiện, sửa event number trong service file:
+sudo nano /etc/systemd/system/rasp-ui.service
+# Sửa EVDEV_DEV_NAME=/dev/input/eventX (thay X)
+sudo systemctl daemon-reload && sudo systemctl restart rasp-ui.service
+
+//////////////////////////////////////////////////////////
+xem log chi tiết
+sudo journalctl -u rasp-backend.service -f
+sudo journalctl -u rasp-ui.service -f
+
+//////////////////////////////////////////////////////////
+Nếu bạn đã lưu cấu hình vào audio_config.json, có thể xem nhanh:
+cat /home/pi/Desktop/headphone/Model/audio_config.json
+
+//////////////////////////////////////////////////////////
+# dừng ngay
+sudo systemctl stop rasp-backend.service
+sudo systemctl stop rasp-ui.service
+
+# tắt auto-start
+sudo systemctl disable rasp-backend.service
+sudo systemctl disable rasp-ui.service
+
+# nếu muốn chặn hoàn toàn (tùy chọn)
+# sudo systemctl mask rasp-backend.service
+# sudo systemctl mask rasp-ui.service
+
+//////////////////////////////////////////////////////////
+Để bật lại sau này:
+
+sudo systemctl enable rasp-backend.service
+sudo systemctl enable rasp-ui.service
+sudo systemctl start rasp-backend.service
+sudo systemctl start rasp-ui.service
+
+//////////////////////////////////////////////////////////
+
+Dừng Raspberry Pi an toàn:
+
+sudo poweroff
+# hoặc
+sudo shutdown -h now
+
+//////////////////////////////////////////////////////////
+arecord -l
+cd Model 
+source env/bin/activate
+export AUDIO_INPUT=plughw:5,0
+sudo systemctl restart rasp-backend.service
+
+//////////////////////////////////////////////////////////
+sudo systemctl restart rasp-backend.service
+sudo systemctl restart rasp-ui.service
+sudo journalctl -u rasp-backend.service -f
+
+//////////////////////////////////////////////////////////
+//////////////////////////////////////////////////////////
+//////////////////////////////////////////////////////////
