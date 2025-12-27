@@ -1,6 +1,24 @@
 PHÁT TRIỂN THIẾT BỊ PHIÊN DỊCH THỜI GIAN THỰC DỰA TRÊN AI
 
+<p align="">
+  <img src="https://ia800309.us.archive.org/12/items/img_iuh/iuh.png" alt="IUH Logo" width="600">
+  <br>
+  <em>Hệ thống phiên dịch thời gian thực - Trường Đại học Công nghiệp TP. Hồ Chí Minh (IUH)</em>
+</p>
+
 Một bộ giải pháp cho phép phiên dịch thoại hai chiều thời gian thực trên thiết bị nhúng (Raspberry Pi hoặc Linux). Dự án tích hợp giao diện LVGL cho UI và một backend Python (Flask) xử lý nhận dạng giọng nói, dịch máy và TTS, tối ưu cho môi trường sử dụng hai tai nghe USB (agent/customer).
+
+---
+
+## 📸 Minh họa giao diện
+
+<p align="">
+  <img src="https://ia800309.us.archive.org/12/items/img_iuh/b%C3%A1o%20c%C3%A1o.png" alt="Main Menu Interface" width="700">
+  <br>
+  <em>Giao diện điều khiển chính trên màn hình cảm ứng</em>
+</p>
+
+---
 
 Prerequisites
 
@@ -148,17 +166,6 @@ Contributing
 2. Run tests and linting locally.
 3. Open a PR with a clear description, testing steps, and any required hardware notes.
 4. Keep PR changes focused; avoid unrelated reformatting.
-
-Add fire to your README 🔥
-
-- Add a logo at the top: place `assets/logo.png` and reference it in markdown:
-
-```md
-![logo](assets/logo.png)
-```
-
-- Add a short demo GIF or screenshot of the UI.
-- Use badges for CI, license, and pypi if applicable.
 
 Developer quick commands
 
